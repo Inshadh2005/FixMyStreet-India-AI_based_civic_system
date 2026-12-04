@@ -1,0 +1,11 @@
+{
+  "name": "FixMyStreet India",
+  "description": "An AI-powered civic reporting platform for reporting potholes, garbage, streetlights, and local issues with auto-classification, location pinning, and live status tracking.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
